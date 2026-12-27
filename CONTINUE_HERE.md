@@ -18,7 +18,7 @@ Műfaj: monster hunter (Witcher-stílusú szerződések) × Hades-látvány × v
 
 **Egy mondatban:** A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal
 ezelőtt betiltották, és az emberiség a gőzbe kapcsolódik — három számkivetett szörnyvadász megbízást
-kap egy birodalmi kémtől: találják meg **Elias Weir** nevű kisfiút, és adják át a megbízónak.
+kap egy birodalmi kémtől: találják meg **Lucianus Weir** nevű kisfiút, és adják át a megbízónak.
 A fiúnak kő nélkül van varázsereje (évszázadok óta az első), **az apja pedig a végső ellenség**.
 
 ---
@@ -116,16 +116,16 @@ időpont × szint), csak a **20 történet-küldetést** kell kézzel megírni. 
 
 | Felvonás | Amit a játékos hisz | Amit valójában |
 |---|---|---|
-| I. | Elrabolt gyereket kell megkeresni | Eli nem elrabolt: **elment** valakiért |
+| I. | Elrabolt gyereket kell megkeresni | Luc nem elrabolt: **elment** valakiért |
 | II. | A szörnyek természeti csapások | **Mind ugyanabból a műhelyből** jönnek |
-| III. | A megbízó a Birodalom | **Igaza van:** Severa végig a Birodalomé (Cursus) — Eli-t fegyver-alapnak kellett átadnia |
+| III. | A megbízó a Birodalom | **Igaza van:** Severa végig a Birodalomé (Cursus) — Lucot fegyver-alapnak kellett átadnia |
 | IV. | A gyerek apja halott | **Él, négyszáz éves, és Hollowmier legbefolyásosabb embere** |
-| V. | Át kell adni Elit a megbízónak | **Nem adják át:** a vadászok emberként védik meg (egy befejezés) |
+| V. | Át kell adni Lucot a megbízónak | **Nem adják át:** a vadászok emberként védik meg (egy befejezés) |
 
 **Főszereplők:**
-- **Elias Weir („Eli")** — varázsereje van, **kő nélkül**, évszázadok óta az első. Nem született: **megalkották**; az ára az anyja (**Maren**) élete volt.
+- **Lucianus Weir („Luc")** — varázsereje van, **kő nélkül**, évszázadok óta az első. Nem született: **megalkották**; az ára az anyja (**Maren**) élete volt.
 - **Valerius Menenius („a Vén Kígyó")** — a fiú apja, a végső ellenség. A legnagyobb mágus; **ő robbantotta ki a Nagy Mágusháborút**; mágiával és tudománnyal alkotja a szörnyeket. Több kő van a testébe varrva → négyszáz éve él. **Polgári álcája: Dr. Asher Blackwood**, a *Blackwood Steamworks* tulajdonosa — **a vadászok tőle vásárolják a felszerelésüket**.
-- **Iulia Severa** — birodalmi kém, utazó fényképésznőnek adva ki magát. **Ő adja a megbízást** (a játék elején ezt még nem lehet tudni). **LEZÁRVA: végig a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
+- **Iulia Severa** — birodalmi kém, utazó fényképésznőnek adva ki magát. **Ő adja a megbízást** (a játék elején ezt még nem lehet tudni). **LEZÁRVA: végig a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
 
 ---
 
@@ -152,8 +152,8 @@ tools/*.py                – a képek/dokumentumok generátor-szkriptjei
 ## DÖNTÉSEK ÉS AMI NYITOTT MARADT
 
 1. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20 (`docs/FOKULDETESEK.md`).
-2. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
-3. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át sem a Birodalomnak, sem Meneniusnak (egy befejezés, S20).
+2. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
+3. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át sem a Birodalomnak, sem Meneniusnak (egy befejezés, S20).
 4. **Vesper** elmondja-e, hogy hallja a szellemeket? *(nyitott — karakterküldetések)*
 5. **Aurel** megtudja-e, hogy Thorne ölte meg az apját — és mit tesz? *(nyitott — karakterküldetések)*
 6. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs apa-felmentés.
@@ -185,7 +185,7 @@ tools/*.py                – a képek/dokumentumok generátor-szkriptjei
 > Lapides Ululantes/Caro Deorum), amiket **csak a Legio Rail gőzvasútjával** lehet megközelíteni.
 > Régiónként 22 küldetés van (88 összesen). Minden szörnyet **másképp** kell megölni, ahogy a
 > legendák tartják (ezüstgolyó, lefejezés, karó a szívbe, a név kimondása stb.). A gyerek
-> (**Elias Weir**) kő nélkül varázsol — évszázadok óta az első —, és **az apja, Valerius Menenius
+> (**Lucianus Weir**) kő nélkül varázsol — évszázadok óta az első —, és **az apja, Valerius Menenius
 > a főgonosz**, aki a Nagy Mágusháborút kirobbantotta és a szörnyeket alkotja; a vadászoknak egy
 > **birodalmi kém, Iulia Severa** adta a küldetést, és ezt a játék elején még nem lehet tudni.
 >

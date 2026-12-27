@@ -15,7 +15,7 @@
 
 > A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal ezelőtt betiltották,
 > és az emberiség a gőzbe kapaszkodik — **Vesper Crane** és két vadásztársa megbízást kap egy
-> birodalmi kémtől: találják meg a fiút, **Elias Weirt**, és adják át a megbízónak.
+> birodalmi kémtől: találják meg a fiút, **Lucianus Weirt**, és adják át a megbízónak.
 > **A fiú az utolsó élő mágus — kő nélkül. Az apja pedig az, aki a Nagy Mágusháborút kirobbantotta,
 > és aki négyszáz éve minden szörnyet megalkotott.**
 
@@ -74,10 +74,11 @@
 
 **Ezt a játék elején nem lehet tudni — a játékos csak a nyomokat gyűjti.**
 
-### 3.1 Elias Weir — „Eli”
+### 3.1 Lucianus Weir — „Luc”
 
+- **A neve:** Lucianus (latin: a *lux* = fény szóból — világos, éles elme; az ókori Lucianus a szellemes intellektus jelképe). A vadászok röviden **„Luc”** néven szólítják.
 - **Varázsereje van, de nincs benne kő.** Ez évszázadok óta nem történt meg: a kővel élő mágusok nem tudnak gyereket nemzeni, a nem-mágusok pedig nem tudnak varázsolni.
-- Eli tehát **nem született: megalkották.** Az apja négyszáz év alatt minden próbálkozása kudarc volt — Eli az első siker, és az ára egy élet volt (az anyjáé).
+- Luc tehát **nem született: megalkották.** Az apja négyszáz év alatt minden próbálkozása kudarc volt — Luc az első siker, és az ára egy élet volt (az anyjáé).
 - Emiatt **ő a legértékesebb lény a kontinensen**: belőle nem lehet „csak" egy új mágus, hanem egy **mágikus vérvonal** — nemzedékek, akik nem halnak meg száz év alatt, és nem őrülnek meg a kőtől.
 
 ### 3.2 Valerius Menenius, a Vén Kígyó — a végső ellenség
@@ -92,17 +93,17 @@
 
 - **Iulia Severa ügynök**, a Birodalmi Cursus (a hírszerzés) embere. Utazó fényképésznőnek adja ki magát.
 - Ő adja a vadászoknak a megbízást: *„Találjátok meg a fiút, élve, és hozzátok el."* A papíron ez egy egyszerű szerződés.
-- **LEZÁRVA (2026-09-23): Severa végig a Birodalomé.** A Birodalmi Cursus ügynöke; Eli-t **élve, fegyver-alapnak** kellett átadnia a Birodalomnak. A vadászok **megbízható, senkivel sem kapcsolatban lévő civilek**, akiket senki sem gyanúsít — pontosan ezért őket használta eszközként. (Részletek: `FOKULDETESEK.md`, S17/S20.)
+- **LEZÁRVA (2026-09-23): Severa végig a Birodalomé.** A Birodalmi Cursus ügynöke; Lucot **élve, fegyver-alapnak** kellett átadnia a Birodalomnak. A vadászok **megbízható, senkivel sem kapcsolatban lévő civilek**, akiket senki sem gyanúsít — pontosan ezért őket használta eszközként. (Részletek: `FOKULDETESEK.md`, S17/S20.)
 
 ### 3.4 A csattanók sorrendje (a játék felépítése ezt szolgálja)
 
 | Felvonás | Amit a játékos hisz | Amit valójában |
 |---|---|---|
-| I. | Egy elrabolt gyereket kell megkeresni | Eli nem elrabolt: **elment** valakiért |
+| I. | Egy elrabolt gyereket kell megkeresni | Luc nem elrabolt: **elment** valakiért |
 | II. | A szörnyek természeti csapások | **Mind ugyanabból a műhelyből** származnak; az aether-detektor „véletlenül" mindig a helyes irányba mutat |
 | III. | A megbízó a Birodalom | **Igaza van a játékosnak:** Severa végig a Birodalomé (Cursus) — bebizonyosodik az S17-ben, kiteljesedik az S20-ban |
 | IV. | A gyerek apja halott | **Él, négyszáz éves, és Hollowmier legbefolyásosabb embere** |
-| V. | Át kell adni Elit a megbízónak | **Nem adják át** — sem Meneniusnak, sem a Birodalomnak: a vadászok emberként védik meg (egy befejezés) |
+| V. | Át kell adni Lucot a megbízónak | **Nem adják át** — sem Meneniusnak, sem a Birodalomnak: a vadászok emberként védik meg (egy befejezés) |
 
 ---
 
@@ -145,7 +146,7 @@ A gőzvasút nem a polgárok kényelmét szolgálja: **a köveket szállítja**.
 | **Történet** | 5 | a főszál; soha nem ismételhető, egyedi helyszín és párbeszéd |
 | **Tábla** (ismételhető) | 8 | Aggie kocsmájából vagy a szerződés-tábláról; a grind alapja |
 | **Vizsgálat / mentés** | 4 | harc nélküli vagy részleges harc: nyomolvasás, NPC-k kimentése |
-| **Elit / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
+| **Lucot / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
 | **Karakter** | 2 | a tábortűz-párbeszédek, a vadászok múltja, Vesper naplója |
 | **Összesen** | **22** | négy régió = **88 küldetés** |
 
@@ -185,7 +186,7 @@ zombi és gólem. Az ismétlés nem lustaság — ez a világ biológiája, és 
 - **I.:** erdőben, nyugodt, mindenki a helyén
 - **II.:** falu széle, bánya szája, mocsár — kevesebb élelem, feszültebb párbeszédek
 - **III.:** hegyi hágó, vihar — már alig beszélnek egymással
-- **IV.:** a tűz körül megjelennek **Eli holmijai** — némán, magyarázat nélkül
+- **IV.:** a tűz körül megjelennek **Luc holmijai** — némán, magyarázat nélkül
 
 > Nulla technológia (nincs építés, nincs NPC-napi rutin), mégis élő: a hub **jön veled**.
 > Mobilon ez aranyat ér.
@@ -271,7 +272,7 @@ A római jelek **felvarrt, hímzett jelvények** (sas + SPQR), nem ókori pánc�
 
 1. **Vertical slice (2–4 hónap, 1–2 fő):** Hollowmier utcája + egy külterületi major, a vérfarkas-szerződés (= a tutorial, S01), a harc, a HUD, a tábortűz — Androidon, fekvő módban.
 2. **Egy régió (6–10 hónap):** az **1. régió teljes** (Hollowmier + külterület, 22 küldetés, 1 mini-boss), napszak, tábortűz, gőzvonat.
-3. **Nagy játék:** a 2–4. régió (regionális szörnycsaládokkal), a Menenius-szál teljes kibontása, egy befejezés (Eli védelme).
+3. **Nagy játék:** a 2–4. régió (regionális szörnycsaládokkal), a Menenius-szál teljes kibontása, egy befejezés (Luc védelme).
 
 **Ne, elsőre:** lovaglás, úszás, teljes időjárás, NPC-napi rutin, forgatható kamera, szinkronhang, autók.
 
@@ -281,9 +282,9 @@ A római jelek **felvarrt, hímzett jelvények** (sas + SPQR), nem ókori pánc�
 
 ## 12. Lezárt döntések és maradék nyitott kérdések
 
-1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
-2. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: megtagadják az átadást (S20, egy befejezés).
-3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Elivel, aki maga is „tiszta" mágia?
+1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
+2. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: megtagadják az átadást (S20, egy befejezés).
+3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Luccal, aki maga is „tiszta" mágia?
 4. **Aurel** megtudja-e, hogy Thorne ölte meg az apját — és mit tesz?
 5. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs tragikus apa-felmentés.
 6. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20, részlet: `FOKULDETESEK.md`.

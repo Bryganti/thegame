@@ -8,7 +8,7 @@ Műfaj: monster hunter (Witcher-stílusú szerződések) × Hades-látvány × v
 
 **Egy mondatban:** A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal
 ezelőtt betiltották, és az emberiség a gőzbe kapcsolódik — három számkivetett szörnyvadász megbízást
-kap egy birodalmi kémtől: találják meg **Elias Weir** nevű kisfiút, és adják át a megbízónak.
+kap egy birodalmi kémtől: találják meg **Lucianus Weir** nevű kisfiút, és adják át a megbízónak.
 A fiúnak kő nélkül van varázsereje (évszázadok óta az első), **az apja pedig a végső ellenség**.
 
 ---
@@ -106,16 +106,16 @@ időpont × szint), csak a **20 történet-küldetést** kell kézzel megírni. 
 
 | Felvonás | Amit a játékos hisz | Amit valójában |
 |---|---|---|
-| I. | Elrabolt gyereket kell megkeresni | Eli nem elrabolt: **elment** valakiért |
+| I. | Elrabolt gyereket kell megkeresni | Luc nem elrabolt: **elment** valakiért |
 | II. | A szörnyek természeti csapások | **Mind ugyanabból a műhelyből** jönnek |
-| III. | A megbízó a Birodalom | **Igaza van:** Severa végig a Birodalomé (Cursus) — Eli-t fegyver-alapnak kellett átadnia |
+| III. | A megbízó a Birodalom | **Igaza van:** Severa végig a Birodalomé (Cursus) — Lucot fegyver-alapnak kellett átadnia |
 | IV. | A gyerek apja halott | **Él, négyszáz éves, és Hollowmier legbefolyásosabb embere** |
-| V. | Át kell adni Elit a megbízónak | **Nem adják át:** a vadászok emberként védik meg (egy befejezés) |
+| V. | Át kell adni Lucot a megbízónak | **Nem adják át:** a vadászok emberként védik meg (egy befejezés) |
 
 **Főszereplők:**
-- **Elias Weir („Eli")** — varázsereje van, **kő nélkül**, évszázadok óta az első. Nem született: **megalkották**; az ára az anyja (**Maren**) élete volt.
+- **Lucianus Weir („Luc")** — varázsereje van, **kő nélkül**, évszázadok óta az első. Nem született: **megalkották**; az ára az anyja (**Maren**) élete volt.
 - **Valerius Menenius („a Vén Kígyó")** — a fiú apja, a végső ellenség. A legnagyobb mágus; **ő robbantotta ki a Nagy Mágusháborút**; mágiával és tudománnyal alkotja a szörnyeket. Több kő van a testébe varrva → négyszáz éve él. **Polgári álcája: Dr. Asher Blackwood**, a *Blackwood Steamworks* tulajdonosa — **a vadászok tőle vásárolják a felszerelésüket**.
-- **Iulia Severa** — birodalmi kém, utazó fényképésznőnek adva ki magát. **Ő adja a megbízást** (a játék elején ezt még nem lehet tudni). **LEZÁRVA: végig a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
+- **Iulia Severa** — birodalmi kém, utazó fényképésznőnek adva ki magát. **Ő adja a megbízást** (a játék elején ezt még nem lehet tudni). **LEZÁRVA: végig a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
 
 ---
 
@@ -142,8 +142,8 @@ tools/*.py                – a képek/dokumentumok generátor-szkriptjei
 ## DÖNTÉSEK ÉS AMI NYITOTT MARADT
 
 1. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20 (`docs/FOKULDETESEK.md`).
-2. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
-3. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át sem a Birodalomnak, sem Meneniusnak (egy befejezés, S20).
+2. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
+3. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át sem a Birodalomnak, sem Meneniusnak (egy befejezés, S20).
 4. **Vesper** elmondja-e, hogy hallja a szellemeket? *(nyitott — karakterküldetések)*
 5. **Aurel** megtudja-e, hogy Thorne ölte meg az apját — és mit tesz? *(nyitott — karakterküldetések)*
 6. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs apa-felmentés.
@@ -175,7 +175,7 @@ tools/*.py                – a képek/dokumentumok generátor-szkriptjei
 > Lapides Ululantes/Caro Deorum), amiket **csak a Legio Rail gőzvasútjával** lehet megközelíteni.
 > Régiónként 22 küldetés van (88 összesen). Minden szörnyet **másképp** kell megölni, ahogy a
 > legendák tartják (ezüstgolyó, lefejezés, karó a szívbe, a név kimondása stb.). A gyerek
-> (**Elias Weir**) kő nélkül varázsol — évszázadok óta az első —, és **az apja, Valerius Menenius
+> (**Lucianus Weir**) kő nélkül varázsol — évszázadok óta az első —, és **az apja, Valerius Menenius
 > a főgonosz**, aki a Nagy Mágusháborút kirobbantotta és a szörnyeket alkotja; a vadászoknak egy
 > **birodalmi kém, Iulia Severa** adta a küldetést, és ezt a játék elején még nem lehet tudni.
 >
@@ -309,7 +309,7 @@ A repó és a munkamappa maradhat **`thegame`**, de ha átnevezed, javasolt: **`
 
 > A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal ezelőtt betiltották,
 > és az emberiség a gőzbe kapaszkodik — **Vesper Crane** és két vadásztársa megbízást kap egy
-> birodalmi kémtől: találják meg a fiút, **Elias Weirt**, és adják át a megbízónak.
+> birodalmi kémtől: találják meg a fiút, **Lucianus Weirt**, és adják át a megbízónak.
 > **A fiú az utolsó élő mágus — kő nélkül. Az apja pedig az, aki a Nagy Mágusháborút kirobbantotta,
 > és aki négyszáz éve minden szörnyet megalkotott.**
 
@@ -368,10 +368,11 @@ A repó és a munkamappa maradhat **`thegame`**, de ha átnevezed, javasolt: **`
 
 **Ezt a játék elején nem lehet tudni — a játékos csak a nyomokat gyűjti.**
 
-### 3.1 Elias Weir — „Eli”
+### 3.1 Lucianus Weir — „Luc”
 
+- **A neve:** Lucianus (latin: a *lux* = fény szóból — világos, éles elme; az ókori Lucianus a szellemes intellektus jelképe). A vadászok röviden **„Luc”** néven szólítják.
 - **Varázsereje van, de nincs benne kő.** Ez évszázadok óta nem történt meg: a kővel élő mágusok nem tudnak gyereket nemzeni, a nem-mágusok pedig nem tudnak varázsolni.
-- Eli tehát **nem született: megalkották.** Az apja négyszáz év alatt minden próbálkozása kudarc volt — Eli az első siker, és az ára egy élet volt (az anyjáé).
+- Luc tehát **nem született: megalkották.** Az apja négyszáz év alatt minden próbálkozása kudarc volt — Luc az első siker, és az ára egy élet volt (az anyjáé).
 - Emiatt **ő a legértékesebb lény a kontinensen**: belőle nem lehet „csak" egy új mágus, hanem egy **mágikus vérvonal** — nemzedékek, akik nem halnak meg száz év alatt, és nem őrülnek meg a kőtől.
 
 ### 3.2 Valerius Menenius, a Vén Kígyó — a végső ellenség
@@ -386,17 +387,17 @@ A repó és a munkamappa maradhat **`thegame`**, de ha átnevezed, javasolt: **`
 
 - **Iulia Severa ügynök**, a Birodalmi Cursus (a hírszerzés) embere. Utazó fényképésznőnek adja ki magát.
 - Ő adja a vadászoknak a megbízást: *„Találjátok meg a fiút, élve, és hozzátok el."* A papíron ez egy egyszerű szerződés.
-- **LEZÁRVA (2026-09-23): Severa végig a Birodalomé.** A Birodalmi Cursus ügynöke; Eli-t **élve, fegyver-alapnak** kellett átadnia a Birodalomnak. A vadászok **megbízható, senkivel sem kapcsolatban lévő civilek**, akiket senki sem gyanúsít — pontosan ezért őket használta eszközként. (Részletek: `FOKULDETESEK.md`, S17/S20.)
+- **LEZÁRVA (2026-09-23): Severa végig a Birodalomé.** A Birodalmi Cursus ügynöke; Lucot **élve, fegyver-alapnak** kellett átadnia a Birodalomnak. A vadászok **megbízható, senkivel sem kapcsolatban lévő civilek**, akiket senki sem gyanúsít — pontosan ezért őket használta eszközként. (Részletek: `FOKULDETESEK.md`, S17/S20.)
 
 ### 3.4 A csattanók sorrendje (a játék felépítése ezt szolgálja)
 
 | Felvonás | Amit a játékos hisz | Amit valójában |
 |---|---|---|
-| I. | Egy elrabolt gyereket kell megkeresni | Eli nem elrabolt: **elment** valakiért |
+| I. | Egy elrabolt gyereket kell megkeresni | Luc nem elrabolt: **elment** valakiért |
 | II. | A szörnyek természeti csapások | **Mind ugyanabból a műhelyből** származnak; az aether-detektor „véletlenül" mindig a helyes irányba mutat |
 | III. | A megbízó a Birodalom | **Igaza van a játékosnak:** Severa végig a Birodalomé (Cursus) — bebizonyosodik az S17-ben, kiteljesedik az S20-ban |
 | IV. | A gyerek apja halott | **Él, négyszáz éves, és Hollowmier legbefolyásosabb embere** |
-| V. | Át kell adni Elit a megbízónak | **Nem adják át** — sem Meneniusnak, sem a Birodalomnak: a vadászok emberként védik meg (egy befejezés) |
+| V. | Át kell adni Lucot a megbízónak | **Nem adják át** — sem Meneniusnak, sem a Birodalomnak: a vadászok emberként védik meg (egy befejezés) |
 
 ---
 
@@ -439,7 +440,7 @@ A gőzvasút nem a polgárok kényelmét szolgálja: **a köveket szállítja**.
 | **Történet** | 5 | a főszál; soha nem ismételhető, egyedi helyszín és párbeszéd |
 | **Tábla** (ismételhető) | 8 | Aggie kocsmájából vagy a szerződés-tábláról; a grind alapja |
 | **Vizsgálat / mentés** | 4 | harc nélküli vagy részleges harc: nyomolvasás, NPC-k kimentése |
-| **Elit / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
+| **Lucot / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
 | **Karakter** | 2 | a tábortűz-párbeszédek, a vadászok múltja, Vesper naplója |
 | **Összesen** | **22** | négy régió = **88 küldetés** |
 
@@ -479,7 +480,7 @@ zombi és gólem. Az ismétlés nem lustaság — ez a világ biológiája, és 
 - **I.:** erdőben, nyugodt, mindenki a helyén
 - **II.:** falu széle, bánya szája, mocsár — kevesebb élelem, feszültebb párbeszédek
 - **III.:** hegyi hágó, vihar — már alig beszélnek egymással
-- **IV.:** a tűz körül megjelennek **Eli holmijai** — némán, magyarázat nélkül
+- **IV.:** a tűz körül megjelennek **Luc holmijai** — némán, magyarázat nélkül
 
 > Nulla technológia (nincs építés, nincs NPC-napi rutin), mégis élő: a hub **jön veled**.
 > Mobilon ez aranyat ér.
@@ -565,7 +566,7 @@ A római jelek **felvarrt, hímzett jelvények** (sas + SPQR), nem ókori pánc�
 
 1. **Vertical slice (2–4 hónap, 1–2 fő):** Hollowmier utcája + egy külterületi major, a vérfarkas-szerződés (= a tutorial, S01), a harc, a HUD, a tábortűz — Androidon, fekvő módban.
 2. **Egy régió (6–10 hónap):** az **1. régió teljes** (Hollowmier + külterület, 22 küldetés, 1 mini-boss), napszak, tábortűz, gőzvonat.
-3. **Nagy játék:** a 2–4. régió (regionális szörnycsaládokkal), a Menenius-szál teljes kibontása, egy befejezés (Eli védelme).
+3. **Nagy játék:** a 2–4. régió (regionális szörnycsaládokkal), a Menenius-szál teljes kibontása, egy befejezés (Luc védelme).
 
 **Ne, elsőre:** lovaglás, úszás, teljes időjárás, NPC-napi rutin, forgatható kamera, szinkronhang, autók.
 
@@ -575,9 +576,9 @@ A római jelek **felvarrt, hímzett jelvények** (sas + SPQR), nem ókori pánc�
 
 ## 12. Lezárt döntések és maradék nyitott kérdések
 
-1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Eli-t fegyver-alapnak kellett átadnia.
-2. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: megtagadják az átadást (S20, egy befejezés).
-3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Elivel, aki maga is „tiszta" mágia?
+1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus); Lucot fegyver-alapnak kellett átadnia.
+2. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: megtagadják az átadást (S20, egy befejezés).
+3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Luccal, aki maga is „tiszta" mágia?
 4. **Aurel** megtudja-e, hogy Thorne ölte meg az apját — és mit tesz?
 5. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs tragikus apa-felmentés.
 6. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20, részlet: `FOKULDETESEK.md`.
@@ -629,10 +630,10 @@ városépítészetben jelenik meg.
 
 | Szereplő | Ki ő |
 |---|---|
-| **Elias Weir** — „Eli” | **A fiú.** Van varázsereje, de **nincs benne kő** — évszázadok óta az első. Nem született: **megalkották.** |
+| **Lucianus Weir** — „Luc” | **A fiú.** Van varázsereje, de **nincs benne kő** — évszázadok óta az első. Nem született: **megalkották.** |
 | **Valerius Menenius** — „a Vén Kígyó” | **A végső ellenség. A fiú apja.** A legnagyobb mágus, aki valaha élt; **ő robbantotta ki a Nagy Mágusháborút**, és ő alkotja a szörnyeket mágiával és tudománnyal. Több kő van a testébe varrva: **négyszáz éve él.** Polgári álcája: **Dr. Asher Blackwood**, a *Blackwood Steamworks* tulajdonosa — aki a vadászok felszerelését is gyártja. |
-| **Iulia Severa ügynök** | **A birodalmi kém**, aki a vadászoknak a megbízást adta. Utazó fényképésznőnek adja ki magát. A játék elején senki sem tudja, kinek dolgozik — **LEZÁRVA: végig a Birodalomé (Birodalmi Cursus)**; Eli-t fegyver-alapnak kellett átadnia a Birodalomnak. |
-| **A fiú anyja** | Csak emlék és egy név: **Maren**. Az ő életébe került Eli. |
+| **Iulia Severa ügynök** | **A birodalmi kém**, aki a vadászoknak a megbízást adta. Utazó fényképésznőnek adja ki magát. A játék elején senki sem tudja, kinek dolgozik — **LEZÁRVA: végig a Birodalomé (Birodalmi Cursus)**; Lucot fegyver-alapnak kellett átadnia a Birodalomnak. |
+| **A fiú anyja** | Csak emlék és egy név: **Maren**. Az ő életébe került Luc. |
 
 ### NPC-k, akik küldetést adnak
 
@@ -730,7 +731,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 | 11 | **A menyasszony** — Ada | Verhollow kripta | Adam Vale | **Az ezüst-kötés elvágása** | párharc: védd meg, ne öld meg |
 | 12 | **Vérnász** ★ | Needle Ridge | Vén Medve Thorne | **A testébe varrt kő kivágása** — ezüst nem hat rá | kombinált boss, minden gomb |
 | 13 | **Karmazsin asszony** ★ | régi villa | Iulia Severa | **Napfény, ezüst, a meghívás megtagadása** | napszak-tervezés, boss-fázisok |
-| ★ | **Valerius Menenius** | Caro Deorum | — | **A saját kövei ellene fordítása** — négyszáz év terhét visszaadni | végső boss, egy befejezés (Eli védelme) |
+| ★ | **Valerius Menenius** | Caro Deorum | — | **A saját kövei ellene fordítása** — négyszáz év terhét visszaadni | végső boss, egy befejezés (Luc védelme) |
 
 ### 5.2 A fejnélküli lovas — miért jó boss?
 
@@ -742,7 +743,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 ### 5.3 A családok (variáns-logika)
 
-| Család | Alap | Elit | Legendás |
+| Család | Alap | Lucot | Legendás |
 |---|---|---|---|
 | Zombi | munkás-holt | bányász-őr | a Verhollow-i mélység |
 | Farkasember | barlow-i falka | „Vérnász fiai” | **Vérnász** |
@@ -793,10 +794,10 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 ## 8. Lezárt döntések és maradék nyitott kérdések
 
 1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus),
-   Eli-t fegyver-alapnak kellett átadnia.
-2. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át
+   Lucot fegyver-alapnak kellett átadnia.
+2. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át
    sem a Birodalomnak, sem Meneniusnak (`FOKULDETESEK.md`, S20).
-3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Elivel, aki maga is „tiszta" mágia?
+3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Luccal, aki maga is „tiszta" mágia?
 4. **Aurel** megtudja-e, hogy Thorne ölte meg az apját?
 5. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs apa-felmentés.
 6. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20 (`FOKULDETESEK.md`).
@@ -814,17 +815,17 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 ## A lezárt döntések (2026-09-23)
 
 - **Szerkezet:** szigorúan lineáris 1→20 (lásd fent).
-- **Iulia Severa:** végig **a Birodalomé** (Birodalmi Cursus ügynöke). Eli-t **élve, fegyver-alapnak**
+- **Iulia Severa:** végig **a Birodalomé** (Birodalmi Cursus ügynöke). Lucot **élve, fegyver-alapnak**
   kellett átadnia a Birodalomnak — a vadászok végig eszközök voltak. Nincs harmadik úrnő, nincs saját agenda.
-- **Eli sorsa:** **a vadászok megvédik, emberként marad velük.** Egy befejezés van: a szállítást megtagadják.
+- **Luc sorsa:** **a vadászok megvédik, emberként marad velük.** Egy befejezés van: a szállítást megtagadják.
 - **Valerius Menenius:** **tiszta főgonosz.** Nincs tragikus apa-felmentés, nincs megbocsátó zárójelenet.
-  Négyszáz év magány után is csak az érdekli, hogy a műve (Eli) az övé legyen.
+  Négyszáz év magány után is csak az érdekli, hogy a műve (Luc) az övé legyen.
 
 ## Alapszabályok a láncban
 
 - A játékos **soha nem használ követ** (nincs korrupció-rendszer) — minden főküldetés potionnal,
   fegyverrel (gladius, balta, kés, revolver, sörétes, puska) és bestiárium-tudással teljesíthető.
-- Eli ereje **csak jelenetben / NPC-ként** működik, a játékos kezébe soha nem kerül.
+- Luc ereje **csak jelenetben / NPC-ként** működik, a játékos kezébe soha nem kerül.
 - Kis döntések vannak (Owen Barlow, Adam Vale, Silas Gray, a labor menekültjei), de ezek **nem**
   hoznak több befejezést: jutalmat, crafting-anyagot és epilógus-jelenetet módosítanak.
 - A régiós bossok (Q020, Q043, Q064, Q086) a régió 5. főküldetésének **zárófázisai** — a kanonikus
@@ -849,11 +850,11 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 | **S11** | Q045 | A víz alatti házak | 8 | vámpírok, küszöb-szabály |
 | **S12** | Q046 | A lámpás, ami nem alszik el | 9 | léleklámpás, eloltás |
 | **S13** | Q047 | A HIDAK | 10 | lovas, csak hajsza-fázis |
-| **S14** | Q048 | A fiú nyoma a mocsárban | 11 | nyomolvasás, Eli üzenete |
+| **S14** | Q048 | A fiú nyoma a mocsárban | 11 | nyomolvasás, Luc üzenete |
 | **S15** | Q049 | A harang szava | 12–13 | **FEJNÉLKÜLI LOVAS (boss)** → jegy a 4. régióba |
 | **S16** | Q067 | A kőoszlopok | 12 | szellemek, a név kimondása |
 | **S17** | Q068 | A zarándokok | 13 | zarándoktábor, Severa pecsétje |
-| **S18** | Q069 | A mélyből jövő | 14 | labor, első találkozás Elivel |
+| **S18** | Q069 | A mélyből jövő | 14 | labor, első találkozás Luccal |
 | **S19** | Q070 | Aki építette a vonalat | 15 | Blackwood = Menenius bizonyítása |
 | **S20** | Q071 | Az apa | 16–18 | **VALERIUS MENENIUS (végső boss)** + egy befejezés |
 
@@ -879,19 +880,19 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 ### S02 — A Weir-ház (Q002, 1. szint, harc nélkül)
 - **Megbízó / helyszín:** **Iulia Severa** (utazó fényképésznőnek adja ki magát) — Hollowmier, a régi negyedek.
-- **Cél:** Severa a tábortűznél adja a szerződést: *„Találjátok meg a fiút, Elias Weirt, **élve**, és
+- **Cél:** Severa a tábortűznél adja a szerződést: *„Találjátok meg a fiút, Lucianus Weirt, **élve**, és
   hozzátok vissza a Legio Rail állomásra.”* Nyomolvasás a Weir-házban: a ház **belülről** van feldúlva,
-  Eli **önszántából ment el** — bepakolt, és az anyja, **Maren** fényképét és jegyzetfüzetét vitte magával.
+  Luc **önszántából ment el** — bepakolt, és az anyja, **Maren** fényképét és jegyzetfüzetét vitte magával.
   A detektor egy üres szobában is zölden jelez.
 - **Szörny / ölés / felkészülés:** nincs harc — nyomolvasás, párbeszéd.
-- **Mit tudsz meg:** Eli-t **nem rabolták el: elment valakiért**. A jegyzetfüzet utolsó lapján gyerekkézzel:
+- **Mit tudsz meg:** Lucot **nem rabolták el: elment valakiért**. A jegyzetfüzet utolsó lapján gyerekkézzel:
   *„A férfiért megyek, aki megcsinált.”*
 - **Jutalom / kapu:** Severa tehervonat-menetsrendje (Blackwood-jegyzékkel) → S03.
 
 ### S03 — A Vigiles pecsétje (Q003, 2. szint)
 - **Megbízó / helyszín:** Tribune **Livia Corvina** (Vigiles) — Hollowmier, kikötő.
 - **Cél:** a Vigiles „fertőzés” miatt pecsételte le a raktárt. Odabent zombi-csorda Blackwood
-  szállítóládák között; Eli-t látták a ládák közt elbújni, és a továbbmenő telekocsin korommal borított
+  szállítóládák között; Lucot látták a ládák közt elbújni, és a továbbmenő telekocsin korommal borított
   gyermekcipő-nyom marad.
 - **Szörny / ölés / felkészülés:** zombi (csorda) — **lefejezés + tűz**; ezüst gladius, tűzolaj.
 - **Mit tudsz meg:** a Birodalom hivatalosan tagadja a mágiát, de a kikötőt már **lezárta és figyeli** —
@@ -917,7 +918,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Szörny / ölés / felkészülés:** gólem — **a mágikus pecsét elpusztítása**; gőzkalapács-csapda, sav,
   irányított célzás (a pecsét-gyengepont tanítása).
 - **Mit tudsz meg:** a gólem, a zombi és a vámpír-szolgák **ugyanazt a pecsétmintát** hordják; a pecsét-töredék
-  aether-ujjlenyomata egyezik a Weir-ház üres szobájáéval — Eli erejének a nyoma.
+  aether-ujjlenyomata egyezik a Weir-ház üres szobájáéval — Luc erejének a nyoma.
 - **Jutalom / kapu:** pecsét-töredék, agyagmag + **Legio Rail jegy → 2. régió** → S06.
 
 ---
@@ -930,13 +931,13 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
   A játékos dönthet: megöli, vagy Thorne elnyomó főzetével **megkíméli** (titoktartás ellenében).
 - **Szörny / ölés / felkészülés:** farkasember — **ezüst golyó *és* penge** (a tűz csak gyorsítja);
   ezüst lövedék, holdfázis-időzítés, dodge-blokk gyakorlása.
-- **Mit tudsz meg:** Owen látta Elit az erdőben — a fiú nem félt tőle, és **Verhollow felé ment tovább**
+- **Mit tudsz meg:** Owen látta Lucot az erdőben — a fiú nem félt tőle, és **Verhollow felé ment tovább**
   (fán zöld égés nélküli gyermek-kézlenyomat).
 - **Jutalom / kapu:** ezüst-érctörmelék (+ Barlow hálája, ha megkímélted) → S07.
 
 ### S07 — A bányamélység (Q024, 6. szint)
 - **Megbízó / helyszín:** Cato Vint (levélben) — Verhollow bánya, víz alatti mélyszintek.
-- **Cél:** a mélyszinteken az **elit bányász-őr** zombi vezet. Elárasztott vágatban Eli gyertyája és
+- **Cél:** a mélyszinteken az **elit bányász-őr** zombi vezet. Elárasztott vágatban Luc gyertyája és
   lélegzőhelye — a fiú itt bújt el napokig.
 - **Szörny / ölés / felkészülés:** zombi elit — **lefejezés + tűz**; tűzolaj, lánc-csapda, sötétben célzás.
 - **Mit tudsz meg:** a halott bányászok nem „fertőzöttek": **ugyanazzal a pecséttel** ébresztették/gépezték fel őket —
@@ -955,7 +956,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Megbízó / helyszín:** **Adam Vale** — Verhollow labor és kripta.
 - **Cél:** a teremtmény **segítséget kér a teremtője ellen**. A legismertebb menekült és a „menyasszony”,
   **Ada** rejtekhelyén található a napló: tételek — munkás/zombi, katona/gólem, menyasszony/alkat —,
-  az utolsó lap: *„E — életképes. Kő nélkül.”* és egy monogram: **A.B.**
+  az utolsó lap: *„L — életképes. Kő nélkül.”* és egy monogram: **A.B.**
 - **Szörny / ölés / felkészülés:** alkatok — **varratok elvágása / villám**; beszélgetés, villám-vezető,
   kés. A főszörny (Adam) **megkímélhető**: a vezérlő varrat átkapcsolásával szövetségesre válthatod.
 - **Mit tudsz meg:** a teremtő „**a Doktor**”, és a jelek szerint Hollowmierből, a Blackwood Steamworksből
@@ -969,7 +970,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Szörny / ölés / felkészülés:** vérnász-falka (ezüst), majd **Vérnász — a testébe varrt kő kivágása**;
   **ezüst nem hat rá** (ez a tanítás), minden mást be kell vetni: csapdák, gőz, tűz, késes zárómozdulat.
 - **Mit tudsz meg:** Vérnász kövén ugyanaz a pecsétminta van; a töredék aether-rezgése egyezik
-  Eli S05-ös ujjlenyomatával.
+  Luc S05-ös ujjlenyomatával.
 - **Jutalom / kapu:** óriás kőtöredék (trófea / crafting-anyag — **nem kerül Vesperre**) +
   **jegy → 3. régió** → S11. Tábortűz-jelenet: Thorne elhallgat, amikor a kőről kérdezik.
 
@@ -982,8 +983,8 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Cél:** vámpír-udvar a víz alatti házakban. A **küszöb-szabály** itt élesben: a vámpír nem lép be
   meghívatlanul — a játék csónakból, házról házra dolgozik, apályhoz időzítve.
 - **Szörny / ölés / felkészülés:** vámpír — **karó + ezüst + küszöb + fény**; karó, szentelt víz, lámpás.
-- **Mit tudsz meg:** az udvar a „Doktor” informátorhálózata. Eli itt járt anyja, Maren emlékéért —
-  Rachel **nem adta ki** a fiút; Eli a harang felé ment tovább Gallowmere-be.
+- **Mit tudsz meg:** az udvar a „Doktor” informátorhálózata. Luc itt járt anyja, Maren emlékéért —
+  Rachel **nem adta ki** a fiút; Luc a harang felé ment tovább Gallowmere-be.
 - **Jutalom / kapu:** vámpír-agyar, Rachel receptje → S12.
 
 ### S12 — A lámpás, ami nem alszik el (Q046, 9. szint)
@@ -1010,10 +1011,10 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 ### S14 — A fiú nyoma a mocsárban (Q048, 11. szint, nyomozás)
 - **Megbízó / helyszín:** — (Vesper nyomolvasása) — Gallowmere kápolna és temető.
 - **Cél:** a kápolna anyakönyvében **Maren Weir** neve szerepel (sír nélkül, a megégetettek közt);
-  Eli a tutajnál szalagot hagyott az oltáron — kézírásos üzenet: a játékos itt tudja meg véglegesen,
-  hogy Eli **az apjához megy számon kérni őt**, nem előle menekül.
+  Luc a tutajnál szalagot hagyott az oltáron — kézírásos üzenet: a játékos itt tudja meg véglegesen,
+  hogy Luc **az apjához megy számon kérni őt**, nem előle menekül.
 - **Szörny / ölés / felkészülés:** nincs főszörny; kísértet-raj só-vas védelemben. **Só, vas, a név ismerete.**
-- **Mit tudsz meg:** az I. felvonás kérdése lezárul — Eli **önként indul apja felé**, a zarándokvonalon.
+- **Mit tudsz meg:** az I. felvonás kérdése lezárul — Luc **önként indul apja felé**, a zarándokvonalon.
 - **Jutalom / kapu:** információ, térkép + Bram harangkulcsa → S15.
 
 ### S15 — A harang szava (Q049, 12–13. szint) ★ régióboss
@@ -1026,7 +1027,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Szörny / ölés / felkészülés:** **FEJNÉLKÜLI LOVAS — harang + sóvonal → oltás → ezüst gladius**;
   harangkötél, só és vas, ezüst penge, sár.
 - **Mit tudsz meg:** Walsh átkát a lámpa **kőpora** tartja fenn, nem a népi babona — és Walsh a hídon
-  **felismerte Elit** (*„az anyja arca”*), és nem bántotta.
+  **felismerte Lucot** (*„az anyja arca”*), és nem bántotta.
 - **Jutalom / kapu:** Walsh lámpása (oltott, trófea), patkó + **jegy → 4. régió** → S16.
 
 ---
@@ -1048,62 +1049,62 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 - **Megbízó / helyszín:** Tribune Livia Corvina — római zarándoktábor a kráternél.
 - **Cél:** hivatalos ellenőrzés a tiltás képmutatásán: a zarándokok „áldott port” vesznek betegségre —
   **őrölt caro deorumot** — évtizedek óta tűri mindenki. Corvina egy **Birodalmi Cursus pecsétes
-  parancsot** talál: Eli átadási pontja **nem** a Legio Rail állomás, hanem **ez a szentély**, határidővel.
+  parancsot** talál: Luc átadási pontja **nem** a Legio Rail állomás, hanem **ez a szentély**, határidővel.
   A pecsét Severáé.
 - **Szörny / ölés / felkészülés:** nincs főszörny; őr-kísértetek. Nyomozás, párbeszéd, döntés.
 - **Mit tudsz meg:** Severa parancsa **titkos birodalmi rendelkezés** — a Birodalom pontosan tudja,
-  hol kell Eli-t várnia. (Severa hűsége ezzel a játékos számára is bizonyított: a Birodalomé.)
+  hol kell Lucot várnia. (Severa hűsége ezzel a játékos számára is bizonyított: a Birodalomé.)
 - **Jutalom / kapu:** Corvina bizalma (a fináléban csak elfordul — nem áll ellen parancsnak, de nem segít rajta) → S18.
 
-### S18 — A mélyből jövő (Q069, 14. szint) ★ első személyes Elivel
+### S18 — A mélyből jövő (Q069, 14. szint) ★ első személyes Luccal
 - **Megbízó / helyszín:** Isolde Karr (+ Adam Vale, ha az S09-ben megkímélted) —
   a Caro Deorum **kráter szentélye alatti labor**.
-- **Cél:** szökött kísérleti alanyok. A laborban tartálysor: **E-01 … E-11 — „nem életképes”**;
-  az **E-12 tábla üres és friss** — Eli-t itt tartották, és ő **elengedte a többieket**. A teremtmények
-  (alkatok/zombik) nem támadják az idegent, aki a fia nevét mondja — **Eli itt van**. Első jelenete:
+- **Cél:** szökött kísérleti alanyok. A laborban tartálysor: **L-01 … L-11 — „nem életképes”**;
+  az **L-12 tábla üres és friss** — Lucot itt tartották, és ő **elengedte a többieket**. A teremtmények
+  (alkatok/zombik) nem támadják az idegent, aki a fia nevét mondja — **Luc itt van**. Első jelenete:
   támad is az erejével (azt hiszi, Blackwood emberei jönnek érte), Vesper **Maren nevét** kimondva állítja meg.
-  Eli **nem jön velük**: felmegy a szentélybe — az apja elé.
+  Luc **nem jön velük**: felmegy a szentélybe — az apja elé.
 - **Szörny / ölés / felkészülés:** alkatok — **varratok elvágása / villám**, vagy tárgyalással átkapcsolás
   (Adam jelenlétében könnyebb); kés, villám-vezető, beszélgetés.
-- **Mit tudsz meg:** Eli az **egyetlen sikeres, kő nélküli** alany; tizenegy elődje kudarc volt,
-  és az ára Maren élete — **Menenius okozta**, nem véletlen baleset. Eli ezért ment el otthonról.
-- **Jutalom / kapu:** labor-kulcs, az E-tábla lenyomata → S19.
+- **Mit tudsz meg:** Luc az **egyetlen sikeres, kő nélküli** alany; tizenegy elődje kudarc volt,
+  és az ára Maren élete — **Menenius okozta**, nem véletlen baleset. Luc ezért ment el otthonról.
+- **Jutalom / kapu:** labor-kulcs, az L-tábla lenyomata → S19.
 
 ### S19 — Aki építette a vonalat (Q070, 15. szint, nyomozás)
-- **Megbízó / helyszín:** — (Vesper) + Eli — a zarándoktábor és a kráter pereme, a tábortűznél.
+- **Megbízó / helyszín:** — (Vesper) + Luc — a zarándoktábor és a kráter pereme, a tábortűznél.
 - **Cél:** a Legio Rail teherszállítmány-főkönyve bizonyítja: a zarándokvonalat a kráterig
   **Blackwood építette**, és a vonat **köveket szállít** Hollowmierbe. A tanúlista aláírása —
   **Valerius Menenius**, négyszáz éve — betűre egyezik Blackwood monogramjával.
   **Vesper itt rakja össze:** a felszerelésük gyártója, a mecénás, az alkimista „Doktora”
-  és a fiú apja **ugyanaz a férfi**. Eli elmondja az apja tervét: teliholdkor Eli erejével
+  és a fiú apja **ugyanaz a férfi**. Luc elmondja az apja tervét: teliholdkor Luc erejével
   **felébreszti az oszlopok alá temetett kőfészket** — a tiltás temetője lesz a hadserege.
 - **Szörny / ölés / felkészülés:** nincs harc — nyomozás, párbeszéd. A tábortűz-jelenetben Severa
   megérkezik a parancsával; Thorne és Aurel közt a Mercer-név miatt csúcsosodik a feszültség.
 - **Mit tudsz meg:** a játékos **itt tudja meg bizonyosan**, hogy Blackwood = Valerius Menenius,
-  és hogy Eli-t a Birodalom is fegyvernek viszi el — a fiú most először hallja ezt vadászok szájából.
+  és hogy Lucot a Birodalom is fegyvernek viszi el — a fiú most először hallja ezt vadászok szájából.
 - **Jutalom / kapu:** bizonyítékcsomag (főkönyv + Severa-pecsét másolata) → S20.
 
 ### S20 — Az apa (Q071, 16–18. szint) ★★ végső boss + egy befejezés
 - **Megbízó / helyszín:** — (a lánc végén senki sem adja) — **Caro Deorum szentély**, a legfrissebb kráter.
 - **Nyitás:** háromoldalú szembesülés. **Menenius** az oltárnál várja a fiát, akit a „művének” nevez.
-  **Severa** Praetoriani kísérettel érkezik a birodalmi átvételi paranccsal: Eli a Birodalomé lesz,
+  **Severa** Praetoriani kísérettel érkezik a birodalmi átvételi paranccsal: Luc a Birodalomé lesz,
   fegyver-alapnak. A vadászok eléjük állnak: **„A fiú nem rakomány.”** Nem szállítják át —
   **ez a játék egyetlen befejezése.**
 - **Boss — VALERIUS MENENIUS (Q086), három fázis:**
   1. **Pecsétek** — a testébe varrt kövek pecsétként élnek; a gólem-szabályt kell használni (pecsét-célzás).
   2. **Teremtmények** — alkat- és zombi-hullámok; varrat/villám-csapdák, és ha megkímélted őket,
      Adam/Ada és a labor menekültjei segítenek (egy jelenet erejéig, jutalomként).
-  3. **A mag** — Eli a saját erejével **feltartja** az apját (NPC-jelenet); a játékos **ezüst gladiussal**
+  3. **A mag** — Luc a saját erejével **feltartja** az apját (NPC-jelenet); a játékos **ezüst gladiussal**
      semmisíti meg egyesével a köveket, miközben só-vas kör tartja vissza a szellemeket.
      Menenius utolsó szavai fenyegetés és átok — **nincs bocsánatkérés, nincs felmentés.**
 - **Zárójelenet:** a kövei megrepednek és porrá hullanak — **a játékos nem veszi fel őket.**
   Severa letartóztatná a csapatot; Aurel és Thorne megállítják. Severa **egyetlen emberi pillanatként**
-  (nem agendaváltásként) hamis jelentést ír: *„E-12 kísérleti alany az apjával együtt meghalt.”*
-  A csapat a tűzhöz ül a kráter peremén — Eli is. A zöld filter a tűznél visszaáll halványra.
-- **Epilógus:** Eli **emberként marad a vadászokkal** (nem fegyver, nem örökös). Maren neve az oszlopra
+  (nem agendaváltásként) hamis jelentést ír: *„L-12 kísérleti alany az apjával együtt meghalt.”*
+  A csapat a tűzhöz ül a kráter peremén — Luc is. A zöld filter a tűznél visszaáll halványra.
+- **Epilógus:** Luc **emberként marad a vadászokkal** (nem fegyver, nem örökös). Maren neve az oszlopra
   vésve marad. A megkímélt teremtmények (Owen, Adam, Ada, Silas) a tűznél tűnhetnek fel vendégként.
   **Post-game:** a szerződés-tábla újratölt, a legendás boss-rematch-ek megnyílnak; a bestiáriumban
-  Eli bejegyzése: *„Nem szörny.”*
+  Luc bejegyzése: *„Nem szörny.”*
 - **Jutalom:** Menenius fejprémiuma (Severa a hivatalos úton kifizeti a „kísérleti alany” után),
   a pecsétgyűrű-trófea, a történet lezárása (a kövek nem felszerelhetők).
 
@@ -1113,7 +1114,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 | Mikor | Amit a játékos hisz | Amit valójában |
 |---|---|---|
-| S02 | Elrabolták a gyereket | Eli **önként ment el** az apjához számon kérni a művét |
+| S02 | Elrabolták a gyereket | Luc **önként ment el** az apjához számon kérni a művét |
 | S05–S08 | A szörnyek fertőzések / természeti csapások | **Egy pecsétmintát** hordoznak — a birodalmi ellátási lánc gyártja őket |
 | S09 | A teremtő egy ismeretlen „Doktor” | A nyomok a **Blackwood Steamworksbe** vezetnek |
 | S17 | A megbízó papíron egyszerű szerződ | A parancs **titkos birodalmi rendelkezés**: Severa végig a Birodalomé |

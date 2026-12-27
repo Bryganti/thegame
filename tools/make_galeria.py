@@ -59,10 +59,10 @@ NAMES = [
         ("Gaius „Vén Medve” Thorne", "Öreg veterán, potion-öv, gőz-lábsín. Titka: ő ölte meg Aurel apját."),
     ]),
     ("A fő rejtély", [
-        ("Elias Weir — „Eli”", "A fiú. Varázsereje van, kő nélkül — évszázadok óta az első. Nem született: megalkották."),
+        ("Lucianus Weir — „Luc”", "A fiú. Varázsereje van, kő nélkül — évszázadok óta az első. Nem született: megalkották."),
         ("Valerius Menenius — „a Vén Kígyó”", "A legnagyobb mágus; ő robbantotta ki a Nagy Mágusháborút, ő alkotja a szörnyeket. Négyszáz éve él. Polgári álcája: Dr. Asher Blackwood."),
         ("Iulia Severa ügynök", "A birodalmi kém, aki a megbízást adta. Utazó fényképésznek adja ki magát. Senki sem tudja, kinek dolgozik."),
-        ("Maren", "Eli anyja — csak emlék és egy név. Az ő életébe került a fiú."),
+        ("Maren", "Luc anyja — csak emlék és egy név. Az ő életébe került a fiú."),
     ]),
     ("Az NPC-k, akik küldetést adnak", [
         ("Cato Vint", "Hollowmier, hullaház — a halottak ismerője."),
@@ -192,7 +192,7 @@ HTML = f"""<!DOCTYPE html>
   <h1>CARO <span>DEORUM</span></h1>
   <p class="logline">A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal ezelőtt
   betiltották, és az emberiség a gőzbe kapaszkodik — <b>Vesper Crane</b> és három vadásztársa megbízást kap
-  egy birodalmi kémtől: találják meg a fiút, <b>Elias Weirt</b>, és adják át a megbízónak.
+  egy birodalmi kémtől: találják meg a fiút, <b>Lucianus Weirt</b>, és adják át a megbízónak.
   A fiú az utolsó élő mágus — kő nélkül. <b>Az apja pedig az, aki a Nagy Mágusháborút kirobbantotta,
   és aki négyszáz éve minden szörnyet megalkotott.</b></p>
   <ul class="meta">
@@ -246,7 +246,7 @@ HTML = f"""<!DOCTYPE html>
   <section>
     <h2>A fő rejtély — amit a játék elején nem lehet tudni</h2>
     <div class="cols">
-      <div class="box twist"><h4>Elias Weir — a fiú</h4><p>Varázsereje van, de <b>nincs benne kő</b> —
+      <div class="box twist"><h4>Lucianus Weir — a fiú</h4><p>Varázsereje van, de <b>nincs benne kő</b> —
         évszázadok óta az első. Nem született: <b>megalkották</b>, és az ára az anyja élete volt.
         Belőle nem „csak” egy mágus lenne, hanem egy <b>mágikus vérvonal</b>.</p></div>
       <div class="box twist"><h4>Valerius Menenius — az apa</h4><p>A legnagyobb mágus, aki valaha élt.
@@ -261,7 +261,7 @@ HTML = f"""<!DOCTYPE html>
     </div>
     <div class="rule">A csattanók sorrendje: elrabolt gyerek → a szörnyek egy műhelyből → Severa nem az,
       akinek látszik → <b>a gyerek apja él és Hollowmier legbefolyásosabb embere</b> → a végső kérdés nem az,
-      hogy megölöd-e Meneniust, hanem hogy <b>mit kezdesz Elivel</b>.</div>
+      hogy megölöd-e Meneniust, hanem hogy <b>mit kezdesz Luccal</b>.</div>
   </section>
 
   <section>
@@ -296,7 +296,7 @@ HTML = f"""<!DOCTYPE html>
         <li><b>I.:</b> erdőben, nyugodt, mindenki a helyén</li>
         <li><b>II.:</b> falu széle, bánya szája, mocsár — feszültebb párbeszédek</li>
         <li><b>III.:</b> hegyi hágó, vihar — már alig beszélnek egymással</li>
-        <li><b>IV.:</b> a tűz körül megjelennek <b>Eli holmijai</b> — némán</li>
+        <li><b>IV.:</b> a tűz körül megjelennek <b>Luc holmijai</b> — némán</li>
       </ul></div>
       <div class="box"><h4>Miért jó nekünk</h4><p>Nulla technológia: nincs építés, nincs NPC-napi rutin,
         nincs útvonal-tervezés. Mégis élő — a hub jön veled. Mobilon ez aranyat ér. És a tűz az

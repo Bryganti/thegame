@@ -42,10 +42,10 @@ városépítészetben jelenik meg.
 
 | Szereplő | Ki ő |
 |---|---|
-| **Elias Weir** — „Eli” | **A fiú.** Van varázsereje, de **nincs benne kő** — évszázadok óta az első. Nem született: **megalkották.** |
+| **Lucianus Weir** — „Luc” | **A fiú.** Van varázsereje, de **nincs benne kő** — évszázadok óta az első. Nem született: **megalkották.** |
 | **Valerius Menenius** — „a Vén Kígyó” | **A végső ellenség. A fiú apja.** A legnagyobb mágus, aki valaha élt; **ő robbantotta ki a Nagy Mágusháborút**, és ő alkotja a szörnyeket mágiával és tudománnyal. Több kő van a testébe varrva: **négyszáz éve él.** Polgári álcája: **Dr. Asher Blackwood**, a *Blackwood Steamworks* tulajdonosa — aki a vadászok felszerelését is gyártja. |
-| **Iulia Severa ügynök** | **A birodalmi kém**, aki a vadászoknak a megbízást adta. Utazó fényképésznőnek adja ki magát. A játék elején senki sem tudja, kinek dolgozik — **LEZÁRVA: végig a Birodalomé (Birodalmi Cursus)**; Eli-t fegyver-alapnak kellett átadnia a Birodalomnak. |
-| **A fiú anyja** | Csak emlék és egy név: **Maren**. Az ő életébe került Eli. |
+| **Iulia Severa ügynök** | **A birodalmi kém**, aki a vadászoknak a megbízást adta. Utazó fényképésznőnek adja ki magát. A játék elején senki sem tudja, kinek dolgozik — **LEZÁRVA: végig a Birodalomé (Birodalmi Cursus)**; Lucot fegyver-alapnak kellett átadnia a Birodalomnak. |
+| **A fiú anyja** | Csak emlék és egy név: **Maren**. Az ő életébe került Luc. |
 
 ### NPC-k, akik küldetést adnak
 
@@ -143,7 +143,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 | 11 | **A menyasszony** — Ada | Verhollow kripta | Adam Vale | **Az ezüst-kötés elvágása** | párharc: védd meg, ne öld meg |
 | 12 | **Vérnász** ★ | Needle Ridge | Vén Medve Thorne | **A testébe varrt kő kivágása** — ezüst nem hat rá | kombinált boss, minden gomb |
 | 13 | **Karmazsin asszony** ★ | régi villa | Iulia Severa | **Napfény, ezüst, a meghívás megtagadása** | napszak-tervezés, boss-fázisok |
-| ★ | **Valerius Menenius** | Caro Deorum | — | **A saját kövei ellene fordítása** — négyszáz év terhét visszaadni | végső boss, egy befejezés (Eli védelme) |
+| ★ | **Valerius Menenius** | Caro Deorum | — | **A saját kövei ellene fordítása** — négyszáz év terhét visszaadni | végső boss, egy befejezés (Luc védelme) |
 
 ### 5.2 A fejnélküli lovas — miért jó boss?
 
@@ -155,7 +155,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 ### 5.3 A családok (variáns-logika)
 
-| Család | Alap | Elit | Legendás |
+| Család | Alap | Lucot | Legendás |
 |---|---|---|---|
 | Zombi | munkás-holt | bányász-őr | a Verhollow-i mélység |
 | Farkasember | barlow-i falka | „Vérnász fiai” | **Vérnász** |
@@ -206,10 +206,10 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 ## 8. Lezárt döntések és maradék nyitott kérdések
 
 1. **Severa:** ✅ LEZÁRVA — végig **a Birodalomé** (Birodalmi Cursus),
-   Eli-t fegyver-alapnak kellett átadnia.
-2. **Eli sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át
+   Lucot fegyver-alapnak kellett átadnia.
+2. **Luc sorsa:** ✅ LEZÁRVA — **a vadászoké (ember)**: nem adják át
    sem a Birodalomnak, sem Meneniusnak (`FOKULDETESEK.md`, S20).
-3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Elivel, aki maga is „tiszta" mágia?
+3. **Vesper** elmondja-e, hogy hallja a szellemeket — és mit jelent ez Luccal, aki maga is „tiszta" mágia?
 4. **Aurel** megtudja-e, hogy Thorne ölte meg az apját?
 5. **Menenius:** ✅ LEZÁRVA — **tiszta főgonosz**, nincs apa-felmentés.
 6. **Főküldi-szerkezet:** ✅ LEZÁRVA — szigorúan lineáris S01→S20 (`FOKULDETESEK.md`).
