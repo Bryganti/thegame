@@ -440,7 +440,7 @@ A gőzvasút nem a polgárok kényelmét szolgálja: **a köveket szállítja**.
 | **Történet** | 5 | a főszál; soha nem ismételhető, egyedi helyszín és párbeszéd |
 | **Tábla** (ismételhető) | 8 | Aggie kocsmájából vagy a szerződés-tábláról; a grind alapja |
 | **Vizsgálat / mentés** | 4 | harc nélküli vagy részleges harc: nyomolvasás, NPC-k kimentése |
-| **Lucot / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
+| **Elit / legendás** | 3 | nehezebb variáns, crafting-anyag jutalommal; a bossok előszobája |
 | **Karakter** | 2 | a tábortűz-párbeszédek, a vadászok múltja, Vesper naplója |
 | **Összesen** | **22** | négy régió = **88 küldetés** |
 
@@ -743,7 +743,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 ### 5.3 A családok (variáns-logika)
 
-| Család | Alap | Lucot | Legendás |
+| Család | Alap | Elit | Legendás |
 |---|---|---|---|
 | Zombi | munkás-holt | bányász-őr | a Verhollow-i mélység |
 | Farkasember | barlow-i falka | „Vérnász fiai” | **Vérnász** |

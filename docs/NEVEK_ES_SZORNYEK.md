@@ -155,7 +155,7 @@ Ez ingyen ad tartalmat: nem kell új csapás-animáció, csak új **szabály**.
 
 ### 5.3 A családok (variáns-logika)
 
-| Család | Alap | Lucot | Legendás |
+| Család | Alap | Elit | Legendás |
 |---|---|---|---|
 | Zombi | munkás-holt | bányász-őr | a Verhollow-i mélység |
 | Farkasember | barlow-i falka | „Vérnász fiai” | **Vérnász** |

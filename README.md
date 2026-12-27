@@ -8,7 +8,7 @@
 
 **Egy mondatban:** A Római Birodalom uralta alternatív vadnyugaton — ahol a mágiát évszázadokkal
 ezelőtt betiltották, és az emberiség a gőzbe kapcsolódik — három számkivetett szörnyvadász megbízást
-kap egy birodalmi kémtől: találják meg az Elias Weir nevű kisfiút, és adják át a megbízónak.
+kap egy birodalmi kémtől: találják meg az Lucianus Weir nevű kisfiút, és adják át a megbízónak.
 A fiúnak kő nélkül van varázsereje — évszázadok óta az első —, **az apja pedig a végső ellenség**.
 
 ---
